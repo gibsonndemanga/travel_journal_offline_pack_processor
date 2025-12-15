@@ -1,0 +1,4 @@
+@TravelJournal.OfflinePackProcessor_HostAddress = http://localhost:5254
+
+GET {{TravelJournal.OfflinePackProcessor_HostAddress}}/offline-packs/phuket_th
+Accept: application/json
